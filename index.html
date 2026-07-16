@@ -1591,56 +1591,60 @@ body.modal-open {
   <div class="container">
     <div class="sidebar">
       <h2 id="categories-title">Categories</h2>
-      <div class="category active" data-category="billing" id="cat-billing">
-        <i class="fas fa-file-invoice-dollar"></i>
+      <div class="category active" data-category="billing1" id="cat-billing1">
+       <i class='fas fa-paper-plane' style='font-size:28px;color: skyblue'></i>
+       <span>Quick Tips</span>
+      </div>
+            <div class="category" data-category="billing" id="cat-billing">
+        <i class='fas fa-file-invoice-dollar'style='font-size:28px;color: skyblue'></i>
         <span>Billing & Payments</span>
       </div>
             <div class="category" data-category="vending" id="cat-vending">
-        <i class="	fas fa-battery-half"></i>
+        <i class='	fas fa-battery-half'style='font-size:28px;color: skyblue'></i>
         <span>Vending Stations</span>
       </div>
       <div class="category" data-category="outages" id="cat-outages">
-        <i class="fas fa-bolt"></i>
+        <i class='fas fa-bolt'style='font-size:28px;color: skyblue'></i>
         <span>Power Outages</span>
       </div>
       <div class="category" data-category="connections" id="cat-connections">
-        <i class="fas fa-tachometer-alt"></i>
+        <i class='fas fa-tachometer-alt'style='font-size:28px;color: skyblue'></i>
         <span>Meters</span>
       </div>
       <div style="display: none;">
   <div class="category" data-category="support" id="cat-support">
-    <i class="fas fa-tools"></i>
+    <i class='fas fa-tools'style='font-size:28px;color: skyblue'></i>
     <span>Technical Support</span>
   </div>
 </div>
      
 
       <div class="category" data-category="service" id="cat-service">
-        <i class="fas fa-building"></i>
+        <i class='fas fa-building'style='font-size:28px;color: skyblue'></i>
         <span>EEU Service</span>
     </div>
     <div class="category" data-category="Enforcment1" id="cat-Enforcment1">
-        <i class="fa fa-lock" aria-hidden="true"></i>
+        <i class='fa fa-lock'style='font-size:28px;color: skyblue'></i>
         <span>Enforcment </span>
     </div>
  <div class="category" data-category="Ethics" id="cat-Ethics">
-        <i class="fas fa-balance-scale"></i>
+        <i class='fas fa-balance-scale'style='font-size:28px;color: skyblue'></i>
         <span>EEU Ethics </span>
       </div>
       <div class="category" data-category="Safety" id="cat-Safety">
-        <i class="fas fa-shield-alt"></i>
+        <i class='fas fa-shield-alt'style='font-size:28px;color: skyblue'></i>
         <span>EEU Safety and Tips </span>
       </div>
              <div class="category" data-category="Company" id="cat-Company">
-        <i class="fas fa-book-open"></i>
+        <i class='fas fa-book-open'style='font-size:28px;color: skyblue'></i>
         <span>Company Words</span>
       </div>
        <div class="category" data-category="care" id="cat-care">
-        <i class="fas fa-phone"></i>
+        <i class='fas fa-phone'style='font-size:28px;color: skyblue'></i>
         <span>Customer Care</span>
       </div>
              <div class="category" data-category="care1" id="cat-care1">
-        <i class="fas fa-globe"></i>
+        <i class='fas fa-globe'style='font-size:28px;color: skyblue'></i>
         <span>Support</span>
       </div>
     </div>
@@ -1745,6 +1749,7 @@ body.modal-open {
         headerSubtitle: "Customer Contact Center",
         //headerSubsubtitle: "Information and Knowledge Base",
         categoriesTitle: "Categories",
+        catBilling1: "Quick Tips",
         catBilling: "Billing & Payments",
         catOutages: "Power Outages",
         catVending: "Vending Stations",
@@ -1758,6 +1763,7 @@ body.modal-open {
         catSafety: "EEU Safety and Tips",
          catCare: "Helpful Numbers",
          catCare1: "For English Language Customer Service",
+        contentTitle1: "Quick Tips",
         contentTitle: "Billing & Payments",
         contentSubtitle: "Select a subcategory to view detailed information",
         subcatPayment: "Payment Methods",
@@ -1800,6 +1806,7 @@ body.modal-open {
         headerSubtitle: "የደንበኞች ግንኙነት ማዕከል",
         //headerSubsubtitle: "የመረጃ እና የእውቀት ",
         categoriesTitle: "ምድቦች",
+        catBilling1: "ለፈጣን መረጃዎች",
         catBilling: "ቢል እና ክፍያዎች",
          catVending: "ካርድ መሙያ ማዕክላት",
         catOutages: "ኃይል መቋረጥ",
@@ -1813,6 +1820,7 @@ body.modal-open {
         catCare: "ጠቃሚ የስልክ ቁጥሮች",
         catCare1: "ለእንግሊዝኛ ቋንቋ የደንበኞች አገልግሎት",
         contentTitle: "ቢል እና ክፍያዎች",
+        contentTitle1: "ለፈጣን መረጃዎች",
         contentSubtitle: "ዝርዝር መረጃ ለማየት ንዑስ ምድብ ይምረጡ",
         subcatPayment: "የክፍያ ዘዴዎች",
         subcatPaymentDesc: "የመስመር ላይ ክፍያዎች፣ ባንክ ማስተላለፎች እና በአካል ክፍያዎችን ጨምሮ የተለያዩ የክፍያ አማራጮች ይገኛሉ።",
@@ -1821,7 +1829,7 @@ body.modal-open {
         subcatPlans: "የክፍያ እቅዶች",
         subcatPlansDesc: "ኦፕሽኖች ለማዘጋጀት የክፍያ እቅዶችን ከሂሳብ ክፍያ  ሙሉ  ማድረግ ካስቸገራችሁ።",
         faqHeading: "በተደጋጋሚ የሚነሱ ጥያቄዎች",
-        searchPlaceholder: "ርዕስ ፈልግ ፣ለምሳሌ 'ኃይል መቋረጥ' ወይም 'አዲስ ቆጣሪ'...",
+        searchPlaceholder: "ርዕስ ፈልግ ፣ለምሳሌ 'ኃይል መቋረጥ' ወይም 'አዲስ ሜትር'...",
         feedbackText: "ለሚሰጡን አስተያየት እናመሰግናለን!",
         subject: "ስለ ድረ-ገጽ አስተያየት",
         langText: "አማርኛ",
@@ -1852,7 +1860,7 @@ body.modal-open {
     
     // Set current language
     let currentLang = 'am';
-    let currentCategory = 'billing';
+    let currentCategory = 'billing1';
     let searchIndex = [];
     
     // Language switcher
@@ -1881,7 +1889,9 @@ body.modal-open {
       document.getElementById('header-subtitle').textContent = langData.headerSubtitle;
       document.getElementById('header-subsubtitle').textContent = langData.headerSubsubtitle;
       document.getElementById('categories-title').textContent = langData.categoriesTitle;
+      document.getElementById('cat-billing1').querySelector('span').textContent = langData.catBilling1;
       document.getElementById('cat-billing').querySelector('span').textContent = langData.catBilling;
+
      document.getElementById('cat-vending').querySelector('span').textContent = langData.catVending;
       document.getElementById('cat-outages').querySelector('span').textContent = langData.catOutages;
       document.getElementById('cat-connections').querySelector('span').textContent = langData.catConnections;
@@ -1895,6 +1905,8 @@ body.modal-open {
       document.getElementById('cat-Enforcment1').querySelector('span').textContent = langData.catEnforcment1;
       document.getElementById('cat-Safety').querySelector('span').textContent = langData.catSafety;
       document.getElementById('content-title').textContent = langData.contentTitle;
+      document.getElementById('content-title').textContent = langData.contentTitle1;
+
       document.getElementById('content-subtitle').textContent = langData.contentSubtitle;
       document.getElementById('faq-heading').textContent = langData.faqHeading;
       document.getElementById('lang-text').textContent = langData.langText;
@@ -1959,7 +1971,749 @@ body.modal-open {
     
     // Category data with subcategories and FAQs
     const categoryData = {
-      billing: {
+      billing1: {
+        name: {
+          en: "Quick Tips",
+          am: "ለፈጣን መረጃዎች"
+        },
+        subcategories: [
+          {
+            id: "Monthly1",
+            name: {
+              en: "Do you know how to top up  Energy for STS smart meter ?",
+              am: " የኤስቲኤስ (STS) ስማርት ቆጣሪ ሃይል እንዴት እንደሚገዛ ያውቃሉ ?"
+            },
+            description: {
+              en: "top up  Energy for STS smart meter ",
+              am: " የስማርት ቆጣሪ ሃይል ለመግዛት "
+            },
+            content: {
+              en: `
+
+             <div class="image-wrapper">
+  <img src="images/1.jpg" alt="Image 1" class="image image-front">
+  <img src="images/2.jpg" alt="Image 2" class="image image-back">
+  <img src="images/3.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>① <strong>Telebirr</strong></p>
+<p>1. Log in to the Telebirr app, go to "Payment," and select "Electric Service Payment."</p>
+<p>2. Choose "Prepaid" and enter your account number.</p>
+<p>3. Enter the amount of electricity you want (in kilowatts) and press Continue.</p>
+<p>4. Enter your PIN code to complete the payment.</p>
+
+<p>② <strong>Mobile Banking</strong></p>
+<p>1. Log in to your commercial bank’s mobile banking app, go to "Bills & Utilities," and select "Ethiopian Electric Utility Prepaid."</p>
+<p>2. To purchase by money, choose "EEU prepaid Topup by amount," or to purchase by kilowatt, choose "EEU prepaid Topup by kWh." Then enter your account number.</p>
+<p>3. Enter your serial number and the amount of money or kilowatts you want to buy.</p>
+<p>4. Enter your PIN code to complete the payment.</p>
+
+<p>③ <strong>Awash Birr Pro</strong></p>
+<p>1. Open the Awash Birr Pro app and enter your password.</p>
+<p>2. Select "Electric Bills."</p>
+<p>3. Choose "Prepaid Smart Meter."</p>
+<p>4. Enter your meter account number (Serial Number).</p>
+<p>5. Enter the amount of money you want to purchase.</p>
+<p>6. Press "Continue to Pay."</p>
+
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+          <div class="image-wrapper">
+  <img src="images/1.jpg" alt="Image 1" class="image image-front">
+  <img src="images/2.jpg" alt="Image 2" class="image image-back">
+  <img src="images/3.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p> ①  <strong> በቴሌብር</strong></p>
+<p>1. ቴሌብር አፕ በመግባት <strong>" ክፍያ "</strong> የሚለው ላይ <strong>" የኤሌክትሪክ አገልግሎት ክፍያ " </strong>የሚለውን መምረጥ</p>
+<p>2. <strong>" ቅድመክፍያ " </strong>የሚለውን በመምረጥ የመለያ ቁጥር ማስገባት </p>
+<p>3. የሚፈልጉትን የሃይል መጠን (ኪሎዋት) በማስገባት <strong>ይቀጥሉን</strong> መጫን</p>
+<p>4.የሚስጥር ቁጥሮዎትን በማስገባት ክፍያዎትን መፈጽመ</p>
+
+<p> ②  <strong> በሞባይል ባንኪንግ</strong></p>
+<p>1. የንግድ ባንክ ሞባይል ባንኪንግ አፕ በመግባት </strong>" Bills & Utilities "</strong> የሚለው ላይ <strong>" Ethiopian Electric Utility Prepaid "</strong> የሚለውን መምረጥ</p>
+<p>2. ከዛም በገንዘብ ለመግዛት <strong>" EEU prepaid Topup by amount "</strong> የሚለውን በመምረጥ ወይንም በኪሎዋት ለመግዛት <strong>"  EEU prepaid Topup by kwh "</strong> የሚለውን በመምረጥ የመለያ ቁጥር ማስገባት </p>
+<p>3. የ </strong> "serial number" </strong>በማስገባት የሚፈልጉትን የገንዘብ  ወይንም የኪሎዋት መጠን ማስገባት</p>
+<p>4.የሚስጥር ቁጥሮዎትን በማስገባት ክፍያዎትን መፈጽመ</p>
+
+<p> ③ <strong>በAWASH BIRR PRO </strong></p>
+<p>
+<p>1. የአዋሽ ብር ፕሮ መተግበሪያን ይክፈቱ እና የይለፍ ቃልዎን ያስገቡ።</p>
+<p>2. <strong>'የኤሌክትሪክ ሂሳቦች' </strong>ን ይምረጡ.</p>
+<p>3. <strong>'የቅድመ ክፍያ ስማርት ሜትር'</strong> ን ይምረጡ።</p>
+<p>4. የእርስዎን <strong>'የቆጣሪ መለያ ቁጥር (Serial Number)'</strong> ያስገቡ.</p>
+<p>5. 'መግዛት የሚፈልጉትን የገንዘብ መጠን' ያስገቡ.</p>
+<p>6. <strong>'ለመክፈል ቀጥል'</strong> የሚለውን ቁልፍ ይጫኑ።</p>
+    </p>
+  </div>
+`
+            }
+          },
+          {
+            id: "Monthly2",
+            name: {
+              en: "Do you know how to top up token?",
+              am: "  ቶክን እንዴት እንደሚሞላ ያውቃሉ ?"
+            },
+            description: {
+              en: "SToken Topup Guidline",
+              am: " ቶክን አሞላል መመሪያ"
+            },
+            content: {
+              en: `
+
+             <div class="image-wrapper">
+  <img src="images/4.jpg" alt="Image 1" class="image image-front">
+  <img src="images/5.jpg" alt="Image 2" class="image image-back">
+  <img src="images/6.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>📱 <strong>Step 1 – Receiving the Token</strong></p>
+<p>
+💳 Using your digital payment option  
+(bank app or mobile banking), make the payment.  
+You will then receive a <strong>20-digit</strong> token number via SMS on your phone.
+</p>
+
+<p>🔢 <strong>Step 2 – Entering the Numbers</strong></p>
+<p>
+Carefully enter the <strong>20-digit</strong> token number you received into your home CIU (Control Unit Device).
+</p>
+
+<p>✅ <strong>Step 3 – Verification and Usage</strong></p>
+<p>
+⌨️ After entering the numbers, press the <strong>Enter</strong> (blue button).  
+If the remote shows <strong>"Accept"</strong> ✅, it means the process was successful 🎉.  
+⚡ You can now start using it!
+</p>
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+             <div class="image-wrapper">
+  <img src="images/4.jpg" alt="Image 1" class="image image-front">
+  <img src="images/5.jpg" alt="Image 2" class="image image-back">
+  <img src="images/6.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p> 📱 <strong>ደረጃ 1 - ቶከኑን መቀበል</strong></p>
+<p>
+💳 በሚጠቀሙበት የዲጂታል ክፍያ አማራጭ
+( የባንክ መተግበሪያ ወይም በሞባይል ባንኪንግ)
+በመክፈል ባለ <strong>20 አሃዝ</strong> የቶከን ቁጥር በስልክዎ ኤስኤምኤስ (SMS) ይቀበሉ።
+</p>
+
+<p>🔢  <strong>ደረጃ 2 - ቁጥሮቹን ማስገባት</strong></p>
+<p>
+ የተቀበሉትን ባለ <strong>20 አሃዝ</strong> የቶከን ቁጥር በቤትዎ ባለው CIU (የመቆጣጠሪያ መሳሪያ)
+ላይ በጥንቃቄ ያስገቡ።
+</p>
+
+<p> ✅ <strong>ደረጃ 3 - ማረጋገጥ እና መጠቀም</strong></p>
+<p>
+⌨️ ቁጥሮቹን አስገብተው ሲጨርሱ
+🔵 <strong>Enter</strong> (ሰማያዊውን ቁልፍ) ይጫኑ።
+ሪሞቱ <strong>"Accept"</strong> ✅ የሚል ምልክት
+ካሳየዎት በተሳካ ሁኔታ ተሞልቷል 🎉፤
+⚡ አሁን መጠቀም ይችላሉ!
+</p>
+    </p>
+  </div>
+`
+            }
+          },
+          {
+            id: "Monthly25",
+            name: {
+             
+              en: "Why does the cost differ for the same amount of energy (kWh)?",
+              
+              am: " ተመሳሳይ የሃይል መጠን(kwh) ሞልተው ብሩ ለምን ይለያያል? "
+
+            },
+            description: {
+              en: "Calculation",
+              am: " ስሌት"
+                        },
+            content: {
+              en: `
+
+                <div class="image-wrapper">
+  <img src="images/7.jpg" alt="Image 1" class="image image-front">
+  <img src="images/8.jpg" alt="Image 2" class="image image-back">
+  <img src="images/9.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>Monthly Customer Tariff Calculation</strong></p>
+
+<p>🔹 <strong>Step 1:</strong> If 50 kWh is loaded</p>
+<p>(Tariff range: 0 – 50 kWh = 0.8377)</p>
+<p>📊 50 kWh × 0.8377 = <strong>41.88 Birr (👈The Customer will pay) </strong></p>
+
+
+<p>🔹 <strong>Step 2:</strong> If another 50 kWh is loaded</p>
+<p>➕ 50 kWh + 50 kWh = <strong>100 kWh</strong></p>
+<p>(Tariff range: 51 – 100 kWh = 2.0324)</p>
+<p>📊 100 kWh × 2.0324 = <strong>203.24 Birr</strong></p>
+<p>🧮 203.24 – 41.88 = <strong>161.35 Birr (👈The Customer will pay)</strong></p>
+
+<p>🔹 <strong>Step 3:</strong> If another 50 kWh is loaded (total 150 kWh)</p>
+<p>➕ 50 kWh + 50 kWh + 50 kWh = <strong>150 kWh</strong></p>
+<p>(Tariff range: 101 – 200 kWh = 3.4549)</p>
+<p>📊 150 kWh × 3.4549 = <strong>518.23 Birr</strong></p>
+<p>🧮 518.23 – 161.35 = <strong>356.885 Birr (👈The Customer will pay)</strong></p>
+
+  
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+              <div class="image-wrapper">
+  <img src="images/7.jpg" alt="Image 1" class="image image-front">
+  <img src="images/8.jpg" alt="Image 2" class="image image-back">
+  <img src="images/9.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;">
+<div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>የሂሳብ አሰላል</strong></p>
+<p>ደንበኛው  በአንድ ወር ውስጥ በተለያየ ቀን ቢሞላ<p>
+<p>🔹 <strong>ደረጃ 1:</strong> የ50 kWh ለመጀመሪያ ጊዜ ሲሞላ</p>
+<p>(ታሪፍ ክልል: 0 – 50 kWh = 0.8377)</p>
+<p>📊 50 kWh × 0.8377 = <strong>41.88 ብር (👈ደንበኛው የሚከፍለው)</strong></p>
+
+<p>🔹 <strong>ደረጃ 2:</strong> ተጨማሪ 50 kWh ከተሞላ</p>
+<p>➕ 50 kWh + 50 kWh = <strong>100 kWh</strong></p>
+<p>(ታሪፍ ክልል: 51 – 100 kWh = 2.0324)</p>
+<p>📊 100 kWh × 2.0324 = <strong>203.24 ብር</strong></p>
+<p>🧮 203.24 – 41.88 = <strong>161.35 ብር (👈ደንበኛው የሚከፍለው)</strong></p>
+
+<p>🔹 <strong>ደረጃ 3:</strong> ተጨማሪ 50 kWh ከተሞላ (ጠቅላላ 150 kWh)</p>
+<p>➕ 50 kWh + 50 kWh + 50 kWh = <strong>150 kWh</strong></p>
+<p>(ታሪፍ ክልል: 101 – 200 kWh = 3.4549)</p>
+<p>📊 150 kWh × 3.4549 = <strong>518.23 ብር</strong></p>
+<p>🧮 518.23 – 161.35 = <strong>356.885 ብር (👈ደንበኛው የሚከፍለው)</strong></p>
+</div>
+
+
+    </p>
+  </div>
+`
+            }
+          },
+          {
+            id: "Monthly3",
+            name: {
+             
+              en: "How much do you know about the use and codes of the CIU (Customer Interface Unit)?",
+              
+              am: "ስለ CIU (customer interface unit) አጠቃቀም እና ኮዶች ምን ያክል ያውቃሉ? "
+
+            },
+            description: {
+              en: "Key codes",
+              am: " ቁልፍ ኮዶች"
+                        },
+            content: {
+              en: `
+
+              <div class="image-wrapper">
+  <img src="images/10.jpg" alt="Image 1" class="image image-front">
+  <img src="images/11.jpg" alt="Image 2" class="image image-back">
+  <img src="images/12.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;"><p>🔑 <strong>Key Codes</strong></p>
+
+<p><strong>👉 031</strong>  To check the volatge  consumption</p>
+<p><strong>👉 034</strong>  To check the current electricity consumption</p>
+<p><strong>👉 000</strong>  To see the total consumption since the meter was installed</p>
+<p><strong>👉 500</strong>  To know how much have been topup</p>
+<p><strong>👉 501</strong>  To view the last amount of consumption loaded</p>
+<p><strong>👉 200</strong>  To check the permitted power(sanction) load</p>
+
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+              <div class="image-wrapper">
+  <img src="images/10.jpg" alt="Image 1" class="image image-front">
+  <img src="images/11.jpg" alt="Image 2" class="image image-back">
+  <img src="images/12.jpg" alt="Image 2" class="image image-back1">
+</div>
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p> ቁልፍ ኮዶች ባጭሩ፡-</p> 
+<p><strong>👉 031</strong> ➔ የወቅቱን የቮልቴጅ መጠን</p>
+<p><strong>👉 034</strong> ➔ የወቅቱን የከረንት መጠን ለማወቅ</p>
+<p> <strong>👉 000</strong> ➔ ቆጣሪው ከተገጠመ ጀምሮ አጠቃላይ የተጠቀሙበትን የፍጆታ መጠን ለማወቅ</p>
+<p><strong>👉 500 </strong>➔ በዲጂታል አማራጮች ምን ያህል ጊዜ እንደሞሉ ለማወቅ</p>
+<p><strong>👉 501 </strong>➔ ለመጨረሻ ጊዜ የሞሉትን የፍጆታ መጠን ለማየት</p>
+<p><strong>👉 200</strong>➔ የተፈቀደለትን የሃይል ጭነት መጠን </p>
+
+    </p>
+  </div>
+`
+            }
+          },
+      
+          {
+            id: "Monthly4",
+            name: {
+              en: " What are the green, orange, and red lights flashing on the electric meter screen?",
+              am: "  የኤሌክትሪክ ቆጣሪ ስክሪን ላይ የሚበሩት አረንጓዴ፣ ብርቱካናማ እና ቀይ መብራቶች ምንድን ናቸው ?"
+            },
+            description: {
+              en: "Direct meter status indicators",
+              am: "  ቀጥታዊ ቆጣሪ ሁኔታ ማሳያ ምልክቶች "
+            },
+            content: {
+              en: `
+       
+<div style="text-align: justify; line-height: 1.6;">
+<p style="color:green;">🟢 Green ➔ Your service is working without any problem.</p>
+
+<p style="color:orange;">🟠 Orange ➔ This sign indicates that your remaining electricity balance is low. It is a pre-warning. Please recharge in time to continue using the service without interruption.</p>
+
+<p style="color:red;">🔴 Red ➔ Your balance has run out or your meter status requires attention. Please recharge quickly or make the necessary adjustments to continue your service.</p>
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+
+             <div style="text-align: justify; line-height: 1.6;">
+<p style="color:green;">🟢 አረንጓዴ ➔ አገልግሎትዎ ያለምንም ችግር እየሰራ ይገኛል።</p>
+
+<p style="color:orange;">🟠 ብርቱካናማ ➔ ይህ ምልክት የኤሌክትሪክ ቀሪ ሂሳብዎ አነስተኛ መሆኑን የሚያሳይ የቅድመ ማስጠንቀቂያ ነው። በጊዜው በመሙላት አገልግሎትዎ ሳይቋረጥ መጠቀምዎን ያረጋግጡ።</p>
+
+<p style="color:red;">🔴 ቀይ ➔ ሂሳብዎ ተሟጧል ወይም የቆጣሪዎ ሁኔታ ትኩረት ይፈልጋል ማለት ነው። እባክዎ በፍጥነት በመሙላት ወይም አስፈላጊውን ማስተካከያ በማድረግ አገልግሎትዎን ይቀጥሉ።</p>
+    </p></p>
+
+    </p>
+  </div>
+
+`
+            }
+          },
+          {
+            id: "Monthly5",
+            name: {
+              en: "What are the benefits of using an STS smart meter?",
+              am: " የኤስቲኤስ (STS) ስማርት ቆጣሪ መጠቀም የሚያስገኘው ጠቀሜታ ምንድን ነው ? "
+            },
+            description: {
+              en: "Benefits of STS ",
+              am: " የኤስቲኤስ ቆጣሪ ጥቅሞች"
+            },
+            content: {
+              en: `
+
+
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>✅ Benefits</p>
+
+<p>👉 Allows monitoring and managing customers’ electricity usage.</p>
+
+<p>👉 Helps customers save time and energy since they can recharge electricity anytime and anywhere.</p>
+
+<p>👉 Reduces the frequency of power interruptions.</p>
+
+<p>👉 Helps protect transformer safety.</p>
+
+<p>👉 Assists in tracking and taking action against illegal electricity usage.</p>
+
+<p>👉 Enables customers to settle their consumption bills using modern and diverse payment options.</p>
+
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+   
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>✅ የሚሰጡት ጥቅሞች</p>
+
+<p>👉 ደንበኞችን የሚጠቀሙትን ሃይል አጠቃቀም ለመከታተልና ለማስተካከል ያስችላል።</p>
+
+<p>👉 ደንበኞች በማነኛውም ጊዜና ቦታ ሆነው ሃይል መሙላት ስለሚችሉ ጊዜያቸውን እና ጉልበታቸውን ለመቆጠብ ይረዳቸዋል።</p>
+
+<p>👉 የሃይል መቆራረጥ ድግግሞሽን ለመቀነስ ይረዳል።</p>
+
+<p>👉 የትራንስፎርምር ደህንነት ለመጠበቅ ይረዳል።</p>
+
+<p>👉 ህገ-ወጥ የሃይል አጠቃቀምን ለመከታተልና እርምጃ ለመውሰድ ይረዳል።</p>
+
+<p>👉 ደንበኞች የፍጆታ ሂሳባቸውን በተዘረጉ ዘመናዊ የክፍያ አማራጮች ለመፈጸም ያስችላል።</p>
+
+    </p>
+  </div>
+`
+            }
+          },
+          {
+            id: "Monthly6",
+            name: {
+              en: "Have you heard about the service offered to those seeking a new electric meter?",
+              am: " ለአዲስ የኤሌክትሪክ_ቆጣሪ ፈላጊ የቀረበውን የምሰራች ሰምተዋል ?"
+            },
+            description: {
+              en: "For customers unable to pay in a lump sum: a long-term deferred payment option.",
+              am: "  በአንድ ጊዜ መክፈል ለማይችሉ ተገልጋዮች፤ የረጅም ጊዜ የእፎይታ ክፍያ አማራጭ"
+            },
+            content: {
+              en: `
+
+         
+<div style="text-align: justify; line-height: 1.6;">
+<p>✅ Requirements to become an early beneficiary:</p>
+
+<p>✨ Apply to join the time-based payment system.</p>
+
+<p>✨ Pay the full registration fee.</p>
+
+<p>✨ From the total installation fee, pay the 10% set aside for the advance payment.</p>
+
+<p>✨ Sign a contractual agreement to pay monthly along with the consumption bill under the time-based payment system, and respect the agreement.</p>
+
+<p>✨ Note: This is allowed only for Single Phase meters.</p>
+
+<p>✨ Payments completed within 6 months are interest-free.</p>
+
+<p>✨ There is also a long-term payment system lasting up to 2 years.</p>
+
+<p>✨ Apply now at the nearest service center to become a beneficiary!</p>
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+    
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>✅ የቀዳሚ ተጠቃሚ መሆን መስፈርቶች፡-</p>
+
+<p>✨ የጊዜ ገደብ ክፍያ ስርዓት ተጠቃሚ ለመሆን ማመልከት።</p>
+
+<p>✨ የማስገመቻ ሙሉ ክፍያ መክፈል።</p>
+
+<p>✨ ከጠቅላላው የማስቀጠያ ክፍያ ላይ ለቅድመ ክፍያ የተቀመጠውን 10% መክፈል።</p>
+
+<p>✨ በጊዜ ገደብ ክፍያ በየወሩ ከፍጆታ ሂሳብ ጋር ክፍያውን ለመፈፀም የውል ስምምነት መፈረም እና ውሉን ማክበር።</p>
+
+<p>✨ የሚፈቀደው ለነጠላ ፌዝ (Single phase) ቆጣሪ ብቻ ነው።</p>
+
+<p>✨ ክፍያውን በ6 ወር ውስጥ ለሚያጠናቅቁ ከወለድ ነፃ ነው።</p>
+
+<p>✨ እስከ 2 ዓመት የሚቆይ የረጅም ጊዜ ክፍያ ስርዓት አለው።</p>
+
+<p>✨ አሁኑኑ በአቅራቢያዎ ወደሚገኝ የአገልግሎት መስጫ ማዕከላች በመቅረብ ተጠቃሚ ይሁኑ።</p>
+    </p>
+  </div>
+`
+            }
+          },
+          
+          {
+            id: "Monthly7",
+            name: {
+              en: "Are you looking for a reliable EV charging station for your electric car?",
+              am: " ለኤሌክትሪክ መኪናዎ አስተማማኝ የቻርጅ ጣቢያ ይፈልጋሉ?"
+            },
+            description: {
+              en: "EV Charge Station location and fees",
+              am: " የቻርጅ ጣቢያ አድራሻ እና አከፋፈል"
+            },
+            content: {
+              en: `
+
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>EV Charging Stations</strong></p>
+
+<p>🌟 Offered with VIP service, 24-hour availability, and great discounts.</p>
+
+<p>📍 <strong>Our Station Addresses:</strong></p>
+<p>⚡ Salite Mihiret (Across from Ministry of Mines)</p>
+<p>⚡ Piyasa (Electric Building / Former Head Office Compound)</p>
+<p>⚡ Koye Feche area, inside Kilinto Special Economic Zone, IPDC compound</p>
+
+<p>🚀 With modern technology — save both time and cost!</p>
+
+<p>💰 <strong>Service Fees:</strong></p>
+<p>⚡ From 4:00 PM to 12:00 AM — 14.85 Birr</p>
+<p>⚡ From 4:00 AM to 11:00 AM — 16.57 Birr</p>
+<p>⚡ From 11:00 AM to 4:00 PM and 12:00 PM to 4:00 PM — 18.28 Birr</p>
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>የኢቪ (EV) ቻርጅ ጣቢያዎች</strong></p>
+
+<p>🌟 በቪአይፒ (VIP) መስተንግዶ፣ በ24 ሰዓት ዝግጁነት እና በታላቅ ቅናሽ አቅርቦልዎታል።</p>
+
+<p>📍 <strong>የጣቢያዎቻችን አድራሻ:</strong></p>
+<p>⚡ ሰዓሊተ ምህረት (ከማዕድን ሚኒስቴር ፊት ለፊት)</p>
+<p>⚡ ፒያሳ (በኤሌክትሪክ ህንፃ / በቀድሞው ዋና መሥሪያ ቤት ግቢ)</p>
+<p>⚡ ኮዬ ፈጬ አካባቢ፣ ቂሊንጦ ልዩ ኢኮኖሚ ዞን፣ ኢንደስትሪ ፓርኮች ልማት ኮርፖሬሽን (IPDC) ግቢ ውስጥ</p>
+
+<p>🚀 በዘመናዊው ቴክኖሎጂ ይዘምኑ፤ ጊዜና ወጪዎን በአንድ ላይ ይቆጥቡ!</p>
+
+<p>💰 <strong>የአገልግሎት ክፍያ:</strong></p>
+<p>⚡ ከምሽቱ 4:00 እስከ ጠዋቱ 12:00 — 14.85 ብር</p>
+<p>⚡ ከጠዋቱ 4:00 እስከ ቀኑ 11:00 — 16.57 ብር</p>
+<p>⚡ ከቀኑ 11:00 እስከ ምሽቱ 4:00 እንዲሁም ከጠዋቱ 12:00 እስከ 4:00 — 18.28 ብር</p>
+    </p>
+  </div>
+`
+            }
+          },
+          {
+            id: "Monthly8",
+            name: {
+              en: "Do you know the energy consumption levels of household electrical appliances?",
+              am: " በመኖሪያ ቤት የኤሌክትሪክ ዕቃዎች ያላቸውን የኢነርጂ ፍጆታ ደረጃ ያውቃሉ?"
+            },
+            description: {
+              en: "electrical appliances energy consumption ",
+              am: " የኤሌክትሪክ ዕቃዎች የኢነርጂ ፍጆታ"
+            },
+            content: {
+              en: `
+
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>Household Electrical Appliances Energy Consumption Levels</strong></p>
+
+<p>🔥 1st. Electric Stove ➔ Accounts for 44% of total household energy consumption, making it the top user.</p>
+
+<p>🍳 2nd. Electric Cooker (Hot Plate) ➔ Takes up 41% of energy consumption.</p>
+
+<p>💡 3rd. Lighting ➔ Uses 12% of the total energy.</p>
+
+<p>📺 4th. Refrigerator, TV, Washing Machine, and Others ➔ Together account for 3% of energy consumption.</p>
+
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>በመኖሪያ ቤት የኤሌክትሪክ ዕቃዎች ኢነርጂ ፍጆታ ደረጃ</strong></p>
+
+<p>🔥 1ኛ. የኤሌክትሪክ ምጣድ ➔ አጠቃላይ የቤት ውስጥ የኃይል ፍጆታ 44% ድርሻ በመያዝ ቀዳሚውን ደረጃ ይይዛል።</p>
+
+<p>🍳 2ኛ. ኤሌክትሪክ ማብሰያ (Hot Plate) እስቶብ ➔ 41% የፍጆታ ድርሻ ይይዛል።</p>
+
+<p>💡 3ኛ. መብራቶች ➔ 12% የፍጆታ ድርሻ አላቸው።</p>
+
+<p>📺 4ኛ. ፍሪጅ፣ ቲቪ፣ የልብስ ማጠቢያ እና ሌሎች ➔ በድምሩ 3% የፍጆታ ድርሻ አላቸው።</p>
+
+</p>
+    </p>
+  </div>
+`
+            }
+          },
+          
+        {
+            id: "Monthly9",
+            name: {
+              en: "How can you reduce your utility bills?",
+              am: "  የፍጆታ ሂሳብዎን እንዴት ሊቀንሱ ይችላሉ ?"
+            },
+            description: {
+              en: "To reduce utility bills",
+              am: " ፍጆታ ሂሳብዎን ለመቀነስ"
+            },
+            content: {
+              en: `
+
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>✅ <strong>Energy Efficiency Guidelines</strong></p>
+
+<p>🌱 Use electrical appliances with energy efficiency labels.</p>
+
+<p>⏰ Operate appliances during off-peak hours when the power load is lower.</p>
+
+<p>🍲 Cook or bake your food between 4:00 AM - 11:00 AM and 4:00 PM - 11:00 PM.</p>
+
+<p>🛡️ Choose appliances that are safe and do not expose you to hazards.</p>
+
+<p>💧 For heating water, use a boiler instead of a stove to reduce energy consumption.</p>
+
+<p>⚠️ Always follow electrical safety guidelines wherever you are.</p>
+
+
+    </p>
+  </div>
+               
+              
+                    `
+                    ,
+              am: `
+
+             
+<div style="text-align: justify; line-height: 1.6;">
+<p>✅ <strong>የኢነርጂ ብቃት መመኪያዎች</strong></p>
+
+<p>🌱 የኢነርጂ ብቃት ተለጣፊ ምልክት ያላቸው የኤሌክትሪክ መገልገያ ዕቃዎችን ይጠቀሙ።</p>
+
+<p>⏰ የሀይል ጭነት በማይበዛበት (በማይጨናነቅበት) ሰዓት ይጠቀሙ።</p>
+
+<p>🍲 (ከጠዋት 4፡00 - ቀኑ 11፡00) እና (ከምሽቱ 4፡00 - ንጋት 11፡00) ድረስ ምግብዎን ያብሰሉ ወይም ይጋግሩ።</p>
+
+<p>🛡️ ኃይል ቆጣቢና ለአደጋ የማያጋልጡ መገልገያዎችን መርጠው ይጠቀሙ።</p>
+
+<p>💧 ውሃን ለማሞቅ ከስቶቭ ይልቅ ቦይለርን በመጠቀም የኢነርጂ ብክነትን ይቀንሱ።</p>
+
+<p>⚠️ በማንኛውም ቦታ የኤሌክትሪክ ደህንነትን መመሪዎችን ይተግብሩ።</p>
+
+    </p>
+  </div>
+`
+            }
+          },
+          
+          {
+            id: "Monthly11",
+            name: {
+              en: "Why and when is an electricity meter inspected?",
+              am: "የኤሌክትሪክ ቆጣሪ ለምንና መቼ ይመረማራል"
+            },
+            description: {
+              en: "Meter inspection",
+              am: " ቆጣሪ ምርመራ"
+            },
+            content: {
+              en: `
+             
+<div style="text-align: justify; line-height: 1.6;">
+    <div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>Meter Inspection Guidelines</strong></p>
+
+<p>🔹 <strong>1. Scheduled Regular Inspections</strong></p>
+<p>🏠 For postpaid customers: Once every two years, with an in‑person visit at your home.</p>
+<p>🔌 For prepaid and three‑phase customers: Once every year, a regular inspection will be conducted.</p>
+
+<hr>
+
+<p>🔹 <strong>2. Unscheduled (Sudden) Inspection Reasons</strong></p>
+<p>⭕ Zero consumption: If electricity usage shows no load for six months or more.</p>
+<p>🔑 Cover opening: If the meter cover is found opened three times or more within a month.</p>
+<p>📉 Reading irregularities: If the meter reading shows extremely high or unusually low differences.</p>
+<p>⚠️ Suspicion or doubt: If electricity theft is suspected or doubtful situations arise.</p>
+
+<hr>
+
+<p>🔹 <strong>3. Safety and Precaution Message</strong></p>
+<p>👷 When a service worker comes to inspect your meter at home, confirm that they are wearing the company uniform and carrying a legal ID card.</p>
+<p>⏰ Our staff are authorized to visit and inspect only during official working hours.</p>
+</div>
+          
+
+    </p>
+  </div>
+              `,
+              am: `
+  
+             
+<div style="text-align: justify; line-height: 1.6;">
+
+
+  <div style="text-align: justify; line-height: 1.6;">
+<p>⚡ <strong>የቆጣሪ ምርመራ መመሪያዎች</strong></p>
+
+<p>🔹 <strong>1. በዕቅድ የሚደረጉ መደበኛ ምርመራዎች</strong></p>
+<p>🏠 ለድህረ-ክፍያ ደንበኞች፦ በየሁለት ዓመቱ አንድ ጊዜ በቤትዎ በአካል በመገኘት።</p>
+<p>🔌 ለቅድመ ክፍያ እና ባለ 3 ፌዝ ደንበኞች፦ በዓመት አንድ ጊዜ መደበኛ ምርመራ ይደረጋል።</p>
+
+<hr>
+
+<p>🔹 <strong>2. ያለ ዕቅድ (ድንገት) ምርመራ ምክንያቶች</strong></p>
+<p>⭕ ዜሮ ፍጆታ፦ ለ6 ወራት እና ከዚያ በላይ ምንም ኃይል ካልተጠቀሰ።</p>
+<p>🔑 የክዳን መከፈት፦ በወር ውስጥ 3 ጊዜ ወይም ከዚያ በላይ የቆጣሪ ክዳን ተከፍቶ ከተገኘ።</p>
+<p>📉 የንባብ መዛባት፦ በጣም የተጋነነ ወይም እጅግ አነስተኛ የቆጣሪ ንባብ ልዩነት ከታየ።</p>
+<p>⚠️ ጥቆማና ጥርጣሬ፦ የኤሌክትሪክ ኃይል ስርቆት ሲጠረጠር ወይም አጠራጣሪ ሁኔታ ሲኖር።</p>
+
+<hr>
+
+<p>🔹 <strong>3. የደህንነትና የጥንቃቄ መልዕክት</strong></p>
+<p>👷 ለቆጣሪ ምርመራ ወደ ቤትዎ የሚመጣ ሠራተኛ የተቋሙን የሥራ ልብስ (ዩኒፎርም) እና ሕጋዊ መታወቂያ መያዙን ያረጋግጡ።</p>
+<p>⏰ ሠራተኞቻችን በሥራ ሰዓት ብቻ የመገኘትና የመመርመር ኃላፊነት አላቸው።</p>
+</div>
+
+    </p>
+  </div>   
+              `
+            }
+          }
+        
+        ],
+        faqs: [
+          {
+            question: {
+              en: "",
+              am: ""
+            },
+            answer: {
+              en: `<p></p>
+                   
+  `
+
+            }
+          }
+        ]
+        
+      },
+
+            billing: {
         name: {
           en: "Billing & Payments",
           am: "ቢል እና ክፍያዎች"
@@ -30352,14 +31106,30 @@ Since electrical hazards can be difficult to control once they occur, it is esse
       
       
       // Initialize with the first category
-      renderSubcategories('billing');
-      renderFAQs('billing');
+      renderSubcategories('billing1');
+      renderFAQs('billing1');
     });
     
     // Function to get icon for subcategory
     function getIconForSubcategory(key) {
       const icons = {
         Monthly: 'fas fa-calendar-alt',
+        Monthly1: 'fas fa-hand-holding-usd',
+          Monthly2: 'fas fa-comment-dollar',
+          Monthly25: 'fas fa-edit',
+            Monthly3: 'fas fa-keyboard',
+              Monthly4: 'fas fa-traffic-light',
+                Monthly5: '	fas fa-poll',
+                  Monthly6: '	fas fa-bullhorn',
+                    Monthly7: 'fas fa-charging-station',
+                      Monthly8: 'fas fa-chart-line',
+                      Monthly9: 'fas fa-coins',
+                      Monthly11: '	fas fa-wrench',
+
+
+
+
+          
         payment: 'fas fa-coins',
         Tariff: 'fas fa-layer-group',
         MonthlyEnergy: 'fas fa-file-invoice',
