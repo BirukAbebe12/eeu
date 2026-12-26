@@ -169,13 +169,23 @@ input {
 
   background-image: url("images/Designer.png");
 
-  background-position: center;
+  position: fixed;
+  inset: 0;
+
+  width: 100vw;
+  height: 100vh;
+  min-height: 100dvh; /* Forces full coverage on mobile browsers when the address bar hides/shows */
+
+  background-color: #004d26;
+  background-image: url("images/Designer.png");
+  background-position: center center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: cover; /* Covers the entire width and height on mobile, laptop, and desktop */
 
   overflow: hidden;
 
   z-index: 9999;
+  
 
   animation: modalFadeIn 0.5s ease;
 }
