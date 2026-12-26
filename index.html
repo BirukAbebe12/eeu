@@ -396,7 +396,7 @@ input {
 
   width: 100%;
 
-  padding: 15px 16px;
+  padding: 8px 10px;
 
   border: 1.5px solid #9ba5a9;
 
@@ -1827,6 +1827,142 @@ input {
       line-height: 1.7;
       font-size: 1.1rem;
     }
+/* Adds true 3D depth to the flip */
+.logo-stage {
+  perspective: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo-orbit {
+  position: relative;
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.4s ease;
+}
+
+/* Interactive magnetic lift when hovered */
+.logo-orbit:hover {
+  transform: scale(1.08);
+}
+
+/* Soft ambient backlight glow */
+.logo-orbit::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 200, 83, 0.35), rgba(255, 214, 0, 0.15), transparent 70%);
+  filter: blur(10px);
+  z-index: -1;
+  animation: pulseAura 3.5s ease-in-out infinite alternate;
+}
+
+.logo-spin {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+  animation: spinYCycle 12s cubic-bezier(0.4, 0.0, 0.2, 1) infinite;
+}
+
+.logo-spin img.eeu-logo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+  backface-visibility: hidden;
+  box-shadow: 0 8px 20px rgba(0, 77, 38, 0.25);
+}
+
+.logo-spin img.front {
+  transform: rotateY(0deg);
+}
+
+.logo-spin img.back {
+  transform: rotateY(180deg);
+}
+
+/* Glossy glass light-beam sweep across the logo */
+.logo-orbit .logo-spin::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 70%
+  );
+  background-size: 200% 100%;
+  animation: glassSheen 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Slow counter-clockwise 3D spin + pause */
+@keyframes spinYCycle {
+  0%, 17% {
+    transform: rotateY(0deg);
+  }
+  75%, 100% {
+    transform: rotateY(-360deg);
+  }
+}
+
+/* Glass reflection sweep */
+@keyframes glassSheen {
+  0%, 35% {
+    background-position: 200% 0;
+  }
+  65%, 100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Ambient backlight breathing */
+@keyframes pulseAura {
+  from {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+  to {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+}
+.input-group.remember-me {
+  margin-top: -10px;   /* Moves the section slightly higher toward the password box */
+  margin-bottom: 14px;
+}
+
+.input-group.remember-me label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;            /* Clean spacing between the text and the checkbox on the right */
+  cursor: pointer;
+  user-select: none;
+  font-weight: 500;
+}
+
+.input-group.remember-me input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #007a3d; /* Matches your Ethiopian Electric Utility green theme */
+}
+
 
   </style>
 </head>
@@ -1846,11 +1982,23 @@ input {
 
       <!-- YOUR ETHIOPIAN ELECTRIC UTILITY LOGO -->
 
+<div class="logo-stage">
+  <div class="logo-orbit">
+    <div class="logo-spin">
       <img
-        src="images\EEU_LOGO2.png"
+        src="images/EEU_LOGO2.png"
         alt="Ethiopian Electric Utility Logo"
-        class="eeu-logo"
-      >
+        class="eeu-logo front"
+      />
+      <img
+        src="images/EEU_LOGO2.png"
+        alt="Ethiopian Electric Utility Logo"
+        class="eeu-logo back"
+      />
+    </div>
+  </div>
+</div>
+
 
 
       <!-- AMHARIC NAME -->
@@ -1977,12 +2125,12 @@ input {
 
       </div>
 <!-- ✅ Remember Me -->
-  <div class="input-group remember-me">
-    <label>
-      <input type="checkbox" id="rememberMe" />
-      Remember Me
-    </label>
-  </div>
+<div class="input-group remember-me">
+  <label for="rememberMe">
+    <span>Remember Me</span>
+    <input type="checkbox" id="rememberMe" />
+  </label>
+</div>
 
   <button type="submit" class="login-btn">Login</button>
   <div class="login-error" id="loginError">Invalid credentials. Try again.</div>
